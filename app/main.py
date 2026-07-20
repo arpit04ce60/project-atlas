@@ -1,4 +1,4 @@
-from app.minitasks.stock_profile import myintro,stock_profile
+from app.minitasks.stock_profile import myintro,stock_profile,check_yes_no_input
 
 def welcome():
     print("=" * 60)
@@ -6,12 +6,32 @@ def welcome():
     print("AI Investment Research Platform")
     print("=" * 60)
 
+
+def run_atlas():
+    stocks_analyzed=[]
+    while True:
+        ticker=stock_profile()
+        stocks_analyzed.append(ticker)
+        analyze_more_stocks=check_yes_no_input("Do you want to analyze more stocks (yes/no)? : ")
+        if not analyze_more_stocks:
+            break
+    
+    print("\n" + "="*40)
+    print("PROJECT ATLAS SESSION SUMMARY")
+    print("\n" + "="*40)
+    print(f"Number of stocks analyzed: {len(stocks_analyzed)}")
+
+    for ticker in stocks_analyzed:
+        print(f"- {ticker}")
+    
+    print("\n" + "="*40)
+    
+
 def main():
     myintro()
     welcome()
-    stock_profile()
-     
-
+    run_atlas()
+    
 if __name__=="__main__":
     main()
  
