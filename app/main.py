@@ -8,6 +8,10 @@ def welcome():
 
 
 def run_atlas():
+    '''This function asks the user to enter stock related data and once all information has been entered
+    user is asked again if they would like to add more stocks, when the user says no a complete
+    list of stocks is printed
+    '''
     stocks_analyzed=[]
     while True:
         ticker=stock_profile()
