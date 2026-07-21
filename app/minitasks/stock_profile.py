@@ -33,8 +33,12 @@ def check_user_float_input(prompt_message, allow_zero):
     '''
 
     while True:
-        
-            user_input=float(input(prompt_message).strip())
+            try:
+             user_input=float(input(prompt_message).strip())
+            except ValueError:
+                print("Enter a valid number")
+                continue
+            
             if user_input < 0:
                 print("Entered Value Cannot be negative")
                 continue
@@ -55,15 +59,19 @@ def check_user_integer_input(prompt_message, allow_zero):
         user_input : Whole number that the user returns : eg - Acutal number of shares
     '''
     while True:
-        
+           try:
             user_input=int(input(prompt_message).strip())
-            if user_input < 0:
+           except ValueError:
+            print("Please enter a valid number")
+            continue
+            
+           if user_input < 0:
                 print("Entered Value cannot be negative")
                 continue
-            elif not allow_zero and user_input == 0:
+           elif not allow_zero and user_input == 0:
                 print("Entered Value needs to be a number greater  0")
                 continue
-            else:
+           else:
                 return user_input
             
 def check_yes_no_input(prompt_message):
