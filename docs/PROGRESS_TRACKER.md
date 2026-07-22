@@ -12,22 +12,23 @@ Become an AI Engineer capable of building production-grade AI applications by de
 
 ---
 
-| Lesson | Topic | Status | Detailed Notes |
-|--------|-------------------------------|------------|----------------|
-| 1 | Environment Setup | ✅ Completed | lessons/lesson-01.md |
-| 2 | Variables & Data Types | ✅ Completed | lessons/lesson-02.md |
-| 3 | Operators & Conditional Logic | ✅ Completed | lessons/lesson-03.md |
-| 4 | Loops & Multi-Stock Analysis | ✅ Completed | lessons/lesson-04.md |
-| 5 | Function Design & Refactoring | ✅ Completed | lessons/lesson-05.md |
-| 6 | Exceptions & Defensive Programming | ✅ Completed | lessons/lesson-06.md |
+| Lesson | Topic | Status | Project Impact |
+|--------|--------------------------------------|------------|----------------|
+| 1 | Environment Setup | ✅ Completed | Project Atlas |
+| 2 | Variables & Data Types | ✅ Completed | Project Atlas |
+| 3 | Operators & Conditional Logic | ✅ Completed | Project Atlas |
+| 4 | Loops & Multi-Stock Analysis | ✅ Completed | Project Atlas |
+| 5 | Function Design & Refactoring | ✅ Completed | Project Atlas |
+| 6 | Exceptions & Defensive Programming | ✅ Completed | Project Atlas |
+| 7 | Introduction to Object-Oriented Programming | ✅ Completed | Practice |
 
 ---
 
 ## Phase 1 Progress
 
 ```
-██████░░░░░░░░░░░░░░
-6 / 20 Lessons Completed
+███████░░░░░░░░░░░░░
+7 / 20 Lessons Completed
 ```
 
 ---
@@ -35,6 +36,7 @@ Become an AI Engineer capable of building production-grade AI applications by de
 ## Skills Acquired
 
 ### Python Fundamentals
+
 - ✅ Variables
 - ✅ Data Types
 - ✅ Operators
@@ -45,34 +47,40 @@ Become an AI Engineer capable of building production-grade AI applications by de
 - ✅ Return Values
 - ✅ Tuple Unpacking
 - ✅ Exception Handling
-- ✅ Defensive Programming
 
 ### Software Engineering
+
+- ✅ Defensive Programming
 - ✅ Function Decomposition
-- ✅ Single Responsibility Principle (SRP)
+- ✅ Single Responsibility Principle
 - ✅ Refactoring
-- ✅ Input Validation
-- ✅ Separation of Concerns
-- ✅ Building Resilient Applications
+- ✅ Object-Oriented Programming Fundamentals
+- ✅ Classes
+- ✅ Objects
+- ✅ Constructors
+- ✅ Methods
 
 ---
 
-## Current Project Milestone
+## Current Project Status
 
-Project Atlas can now:
+Project Atlas now includes:
 
-- Analyze multiple stock investments
-- Validate all user inputs
-- Recover from invalid user entries
-- Generate formatted investment reports
-- Display session summaries
-- Calculate investment metrics and ratings
-- Continue running without crashing on expected input errors
+- Multi-stock analysis
+- Input validation
+- Exception handling
+- Modular functions
+- Reusable calculations
+- Session summaries
+
+The project is ready for its first object-oriented refactor.
 
 ---
 
 ## Next Lesson
 
-**Lesson 7 — Object-Oriented Programming (Classes & Objects)**
+**Lesson 8 — Refactoring Project Atlas with Classes**
 
-We'll begin modeling our application using objects instead of passing groups of related variables around. This is a major milestone toward writing scalable, production-grade software.
+We'll replace the procedural stock model with a real `Stock` class and begin transforming Project Atlas into a production-style object-oriented application.
+
+This is the first lesson where OOP becomes part of the actual project.
