@@ -1,4 +1,5 @@
 from app.minitasks.stock_profile import myintro,stock_profile,check_yes_no_input
+from app.models.stock import Stock
 
 def welcome():
     print("=" * 60)
@@ -12,21 +13,22 @@ def run_atlas():
     user is asked again if they would like to add more stocks, when the user says no a complete
     list of stocks is printed
     '''
-    stocks_analyzed=[]
+    
+    stocks_analyzed :list[Stock]=[]
     while True:
-        ticker=stock_profile()
-        stocks_analyzed.append(ticker)
+        stock=stock_profile()
+        stocks_analyzed.append(stock)
         analyze_more_stocks=check_yes_no_input("Do you want to analyze more stocks (yes/no)? : ")
         if not analyze_more_stocks:
             break
     
     print("\n" + "="*40)
     print("PROJECT ATLAS SESSION SUMMARY")
-    print("\n" + "="*40)
+    print("="*40)
     print(f"Number of stocks analyzed: {len(stocks_analyzed)}")
 
-    for ticker in stocks_analyzed:
-        print(f"- {ticker}")
+    for stock in stocks_analyzed:
+        print(f"- {stock.ticker}")
     
     print("\n" + "="*40)
     

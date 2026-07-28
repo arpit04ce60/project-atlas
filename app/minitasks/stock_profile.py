@@ -1,3 +1,5 @@
+from app.models.stock import Stock
+
 def myintro():
     print("#"*60)
     print("My Name is Arpit Shah and am starting my journey as an AI engineer")
@@ -94,99 +96,15 @@ def check_yes_no_input(prompt_message):
         else:
             return False
         
-
-def calculate_investment_metrics(current_price, purchase_price, number_of_shares):
-    '''
-    This function calculates key metrics of user's investment
-    Args
-        current_price : Current value of the stock
-        purchase_price : User bought the stock at this price
-        number_of_shars : Number of shares purchased by user
-    
-    Return
-        user_input : Decimal number that the user returns : eg - Acutal purchase price
-    '''
-    total_invested = purchase_price * number_of_shares
-    current_value = current_price * number_of_shares
-    profit_loss = current_value - total_invested
-    profit_loss_percentage = ((current_price - purchase_price)/purchase_price) * 100
-    return(total_invested, current_value, profit_loss, profit_loss_percentage)
-
-def calculate_investment_rating(profit_loss_percentage):
-    '''
-    This function calculates investment rating based on profit/loss percentage
-    
-    Args
-        profit_loss_percentage : Profit or loss percentage of the investment
-    
-    Return
-        investment_rating : String rating like "EXCELLENT INVESTMENT", "GOOD INVESTMENT", etc.
-    '''
-    if  profit_loss_percentage >= 25:
-        investment_rating = "EXCELLENT INVESTMENT"
-    elif profit_loss_percentage >= 10:
-         investment_rating = "GOOD INVESTMENT"
-    elif profit_loss_percentage > 0:
-        investment_rating = "SMALL GAIN"
-    elif profit_loss_percentage == 0:
-        investment_rating = "BREAK EVEN"
-    else:
-        investment_rating = "LOSING POSITION"
-    
-    return investment_rating
-
-def calculate_position(current_value,total_invested):
-    '''
-    This function determines the current position status of an investment
-    
-    Args
-        current_value : Current value of the investment
-        total_invested : Total amount invested
-    
-    Return
-        position_status : String indicating "PROFIT", "BREAK EVEN", or "LOSS"
-    '''
-    if current_value > total_invested:
-        position_status = "PROFIT"
-    elif current_value == total_invested:
-        position_status = "BREAK EVEN"
-    else:
-        position_status = "LOSS"
-    
-    return position_status
-
 def print_stock_report(
-    report_title,
-    ticker,
-    company_name,
-    current_price,
-    purchase_price,
-    number_of_shares,
-    total_invested,
-    current_value,
-    profit_loss,
-    profit_loss_percentage,
-    investment_rating,
-    position_status,
-    is_watchlist,
+    stock: Stock,report_title
 ):
     '''
     This function prints a formatted stock investment report
     
     Args
-        report_title : Title of the report
-        ticker : Stock ticker symbol
-        company_name : Name of the company
-        current_price : Current stock price
-        purchase_price : Purchase price per share
-        number_of_shares : Number of shares owned
-        total_invested : Total amount invested
-        current_value : Current market value
-        profit_loss : Profit or loss amount
-        profit_loss_percentage : Profit or loss percentage
-        investment_rating : Investment rating string
-        position_status : Position status (PROFIT, LOSS, etc.)
-        is_watchlist : Boolean indicating if stock is on watchlist
+        stock : Stock Object
+        report_title : Title of the report being printed
     
     Return
         None : This function prints the report to console
@@ -194,23 +112,23 @@ def print_stock_report(
     print("="*len(report_title))
     print(f"{report_title}")
     print("="*len(report_title))
-    print(f"{'TICKER':<20} - {ticker}")
-    print(f"{'COMPANY NAME':<20} - {company_name}")
-    print(f"{'CURRENT PRICE':<20} - ${current_price:,.2f}")
-    print(f"{'PURCHASE PRICE':<20} - ${purchase_price:,.2f}")
-    print(f"{'NUMBER OF SHARES':<20} - {number_of_shares}")
-    print(f"{'TOTAL INVESTED':<20} - ${total_invested:,.2f}")
-    print(f"{'MARKET VALUE':<20} - ${current_value:,.2f}")
-    print(f"{'PROFIT / LOSS':<20} - ${profit_loss:,.2f}")
-    print(f"{'PROFIT / LOSS %':<20} - {profit_loss_percentage:,.2f}%")
-    print(f"{'INVESTMENT RATING':<20} - {investment_rating}")
-    print(f"{'POSITION':<20} - {position_status}")
-    print(f"{'ON WATCHLIST':<20} - {is_watchlist}")
+    print(f"{'TICKER':<20} - {stock.ticker}")
+    print(f"{'COMPANY NAME':<20} - {stock.company_name}")
+    print(f"{'CURRENT PRICE':<20} - ${stock.current_price:,.2f}")
+    print(f"{'PURCHASE PRICE':<20} - ${stock.purchase_price:,.2f}")
+    print(f"{'NUMBER OF SHARES':<20} - {stock.number_of_shares}")
+    print(f"{'TOTAL INVESTED':<20} - ${stock.total_invested():,.2f}")
+    print(f"{'MARKET VALUE':<20} - ${stock.market_value():,.2f}")
+    print(f"{'PROFIT / LOSS':<20} - ${stock.profit_loss():,.2f}")
+    print(f"{'PROFIT / LOSS %':<20} - {stock.profit_loss_percentage():,.2f}%")
+    print(f"{'INVESTMENT RATING':<20} - {stock.investment_rating()}")
+    print(f"{'POSITION':<20} - {stock.position_status()}")
+    print(f"{'ON WATCHLIST':<20} - {stock.is_watchlist}")
     print("="*len(report_title))
     
     
         
-def stock_profile():
+def stock_profile() -> Stock:
     '''
     This function collects user input and generates a complete stock investment profile report
     
@@ -218,7 +136,7 @@ def stock_profile():
         None
     
     Return
-        ticker : Stock ticker symbol entered by the user
+        Stock : returns Stock Object
     '''
 
     ticker = check_user_text_input("Enter the stock ticker symbol : ").upper()
@@ -228,29 +146,19 @@ def stock_profile():
     number_of_shares = check_user_integer_input("Enter number of shares you own : ", allow_zero = False)
     is_watchlist = check_yes_no_input("Do you have this stock in your watchlist (yes/no)? : ")
     report_title = "PROJECT ATLAS STOCK PROFILE"
-    investment_rating = "GOOD"
-    position_status = "LOSS"
 
-    (total_invested, current_value, profit_loss, profit_loss_percentage) = calculate_investment_metrics(current_price, purchase_price, number_of_shares)
+    stock = Stock(ticker,
+                  company_name,
+                  current_price,
+                  purchase_price,
+                  number_of_shares,
+                  is_watchlist
+                )
 
-    investment_rating = calculate_investment_rating(profit_loss_percentage)
-
-    position_status = calculate_position(current_value, total_invested)
+    
 
     print_stock_report(
-    report_title,
-    ticker,
-    company_name,
-    current_price,
-    purchase_price,
-    number_of_shares,
-    total_invested,
-    current_value,
-    profit_loss,
-    profit_loss_percentage,
-    investment_rating,
-    position_status,
-    is_watchlist,
+    stock , report_title
 )
     
-    return ticker
+    return stock
