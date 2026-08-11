@@ -1,5 +1,7 @@
-from app.minitasks.stock_profile import myintro,stock_profile,check_yes_no_input
+from app.input.stock_input import (collect_stock_input,
+                                   check_yes_no_input)
 from app.models.stock import Stock
+from app.reports.stock_report import (print_stock_report)
 
 def welcome():
     print("=" * 60)
@@ -16,7 +18,8 @@ def run_atlas():
     
     stocks_analyzed :list[Stock]=[]
     while True:
-        stock=stock_profile()
+        stock=collect_stock_input()
+        print_stock_report(stock)
         stocks_analyzed.append(stock)
         analyze_more_stocks=check_yes_no_input("Do you want to analyze more stocks (yes/no)? : ")
         if not analyze_more_stocks:
@@ -34,7 +37,6 @@ def run_atlas():
     
 
 def main():
-    myintro()
     welcome()
     run_atlas()
     
