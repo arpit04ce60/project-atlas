@@ -1,4 +1,5 @@
 from app.models.stock import Stock
+import json
 
 def check_user_text_input(prompt_message):
     '''
@@ -91,9 +92,6 @@ def check_yes_no_input(prompt_message):
             return False
         
 
-    
-    
-        
 
 def collect_stock_input() -> Stock:
     '''

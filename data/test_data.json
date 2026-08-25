@@ -1,0 +1,124 @@
+{
+    "stocks": [
+        {
+            "ticker": "NVDA",
+            "company_name": "NVIDIA",
+            "current_price": 8999.0,
+            "purchase_price": 99.0,
+            "number_of_shares": 900,
+            "is_watchlist": false
+        },
+        {
+            "ticker": "GOOGL",
+            "company_name": "ALPHABET",
+            "current_price": 200.0,
+            "purchase_price": 30.0,
+            "number_of_shares": 60,
+            "is_watchlist": true
+        },
+        {
+            "ticker": "AVGO",
+            "company_name": "BROADCOAM",
+            "current_price": 400.0,
+            "purchase_price": 50.0,
+            "number_of_shares": 600,
+            "is_watchlist": false
+        },
+        {
+            "ticker": "MU",
+            "company_name": "MICRON",
+            "current_price": 700.0,
+            "purchase_price": 100.0,
+            "number_of_shares": 900,
+            "is_watchlist": true
+        },
+        {
+            "ticker": "ANET",
+            "company_name": "ARISTA NETWORKS",
+            "current_price": 600.0,
+            "purchase_price": 90.0,
+            "number_of_shares": 90,
+            "is_watchlist": false
+        },
+        {
+            "ticker": "INTC",
+            "company_name": "INTEL",
+            "current_price": 120.0,
+            "purchase_price": 40.0,
+            "number_of_shares": 1000,
+            "is_watchlist": false
+        },
+        {
+            "ticker": "NBIS",
+            "company_name": "NEBIUS GROUP",
+            "current_price": 40.0,
+            "purchase_price": 899.0,
+            "number_of_shares": 88,
+            "is_watchlist": true
+        },
+        {
+            "ticker": "IREN",
+            "company_name": "IRIS TECHNOLOGIES",
+            "current_price": 800.0,
+            "purchase_price": 88.0,
+            "number_of_shares": 899,
+            "is_watchlist": true
+        },
+        {
+            "ticker": "META",
+            "company_name": "META PLATFORMS INC",
+            "current_price": 788.0,
+            "purchase_price": 600.0,
+            "number_of_shares": 30,
+            "is_watchlist": true
+        },
+        {
+            "ticker": "TSMC",
+            "company_name": "TAIWAN SEMICONDUCTOR",
+            "current_price": 950.0,
+            "purchase_price": 300.0,
+            "number_of_shares": 70,
+            "is_watchlist": true
+        },
+        {
+            "ticker": "ASML",
+            "company_name": "ASML HOLDING NV",
+            "current_price": 1500.0,
+            "purchase_price": 800.0,
+            "number_of_shares": 5,
+            "is_watchlist": false
+        },
+        {
+            "ticker": "NOW",
+            "company_name": "SERVICE NOW",
+            "current_price": 780.0,
+            "purchase_price": 300.0,
+            "number_of_shares": 90,
+            "is_watchlist": true
+        },
+        {
+            "ticker": "CRM",
+            "company_name": "SALESFORCE INC",
+            "current_price": 800.0,
+            "purchase_price": 90.0,
+            "number_of_shares": 90,
+            "is_watchlist": true
+        },
+        {
+            "ticker": "MRVL",
+            "company_name": "MARVELL",
+            "current_price": 1200.0,
+            "purchase_price": 899.0,
+            "number_of_shares": 78,
+            "is_watchlist": true
+        },
+        {
+            "ticker": "SMCI",
+            "company_name": "SUPER MICRO COMPUTER",
+            "current_price": 800.0,
+            "purchase_price": 900.0,
+            "number_of_shares": 80,
+            "is_watchlist": false
+        }
+    ]
+}

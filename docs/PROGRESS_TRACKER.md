@@ -12,7 +12,7 @@ Become an AI Engineer capable of building production-grade AI applications and A
 
 ---
 
-## Lesson Progress
+# Lesson Progress
 
 | Lesson | Topic | Status | Project Impact |
 |---------|----------------------------------------------|------------|----------------|
@@ -24,29 +24,27 @@ Become an AI Engineer capable of building production-grade AI applications and A
 | 6 | Exception Handling & Defensive Programming | ✅ Completed | Project Atlas |
 | 7 | Object-Oriented Programming Fundamentals | ✅ Completed | Practice Lab |
 | 8 | Refactoring Project Atlas with Classes | ✅ Completed | Project Atlas |
-| 9 | Git & Professional Development Workflow | ⏳ Next | Project Atlas |
-| 10 | Modules & Packages | ⏳ Planned | Project Atlas |
-| 11 | Testing with pytest | ⏳ Planned | Project Atlas |
-| 12 | Logging | ⏳ Planned | Project Atlas |
-| 13 | Financial APIs | ⏳ Planned | Project Atlas |
-| 14 | JSON & HTTP | ⏳ Planned | Project Atlas |
-| 15 | PostgreSQL Basics | ⏳ Planned | Project Atlas |
-| 16 | Pandas Fundamentals | ⏳ Planned | Project Atlas |
-| 17 | Clean Architecture | ⏳ Planned | Project Atlas |
-| 18 | Project Refactoring | ⏳ Planned | Project Atlas |
-| 19 | Phase 1 Integration | ⏳ Planned | Project Atlas |
-| 20 | Phase 1 Capstone | ⏳ Planned | Project Atlas |
+| 9 | Git & Professional Development Workflow | ✅ Completed | Project Atlas |
+| 10 | Modules, Packages & Project Architecture | ✅ Completed | Project Atlas |
+| 11 | File Handling, JSON & Persistence | ✅ Completed | Project Atlas |
+| 12 | Testing with pytest | ✅ Completed | Project Atlas |
+| 13 | Logging | ⏳ Next | Project Atlas |
+| 14 | Ruff, Clean Code & Type-Hint Quality | ⏳ Planned | Project Atlas |
+| 15 | Phase 1 Integration & Refactoring | ⏳ Planned | Project Atlas |
+| 16 | Phase 1 Capstone | ⏳ Planned | Project Atlas |
+
+> Phase 1 lesson sequencing is aligned with the actual work completed. The authoritative Master Plan topics remain unchanged.
 
 ---
 
 # Phase 1 Progress
 
 ```text
-████████░░░░░░░░░░░░
-8 / 20 Lessons Completed
+███████████████░░░░░
+12 / 16 Lessons Completed
 ```
 
-**Completion:** **40%**
+**Completion:** **75%**
 
 ---
 
@@ -65,7 +63,15 @@ Become an AI Engineer capable of building production-grade AI applications and A
 - ✅ Tuple Unpacking
 - ✅ Exception Handling
 
----
+## Object-Oriented Programming
+
+- ✅ Classes
+- ✅ Objects
+- ✅ Constructors
+- ✅ Methods
+- ✅ Object Collections
+- ✅ Method Reuse
+- ✅ Domain modeling with `Stock`
 
 ## Software Engineering
 
@@ -73,16 +79,64 @@ Become an AI Engineer capable of building production-grade AI applications and A
 - ✅ Function Decomposition
 - ✅ Refactoring
 - ✅ Single Responsibility Principle
-- ✅ Object-Oriented Programming
-- ✅ Classes
-- ✅ Objects
-- ✅ Constructors
-- ✅ Methods
-- ✅ Object Collections
-- ✅ Method Reuse
 - ✅ Separation of Concerns
-- ✅ Type Hints
-- ✅ Production OOP Refactoring
+- ✅ Modules & Packages
+- ✅ `__init__.py`
+- ✅ Absolute vs relative import concepts
+- ✅ Dependency direction
+- ✅ Circular import reasoning
+- ✅ Main/orchestrator pattern
+- ✅ Professional project structure
+- ✅ Type-hint fundamentals
+- ✅ Git fundamentals
+- ✅ Branches and merge
+- ✅ Rebase concepts
+- ✅ Stash
+- ✅ `git restore`
+- ✅ `git reset` — soft/mixed/hard
+- ✅ `git revert`
+- ✅ Safe shared-history reasoning
+
+## File Handling & Persistence
+
+- ✅ `with open()`
+- ✅ Read and write modes
+- ✅ JSON objects and arrays
+- ✅ `json.dump()`
+- ✅ `json.load()`
+- ✅ Serialization
+- ✅ Deserialization
+- ✅ `Stock` → dictionary
+- ✅ Dictionary → `Stock`
+- ✅ Source data vs derived data
+- ✅ Multiple-stock JSON persistence
+- ✅ Read → Modify → Write
+- ✅ Duplicate ticker detection
+- ✅ Existing-stock updates
+- ✅ `FileNotFoundError`
+- ✅ `json.JSONDecodeError` protection
+- ✅ Session state vs persistent state
+- ✅ `pathlib` / `Path`
+- ✅ Externalized file configuration
+- ✅ Configuration vs secrets
+- ✅ `.env` vs `.env.example` concepts
+
+## Testing
+
+- ✅ Automated testing with `pytest`
+- ✅ Test discovery and execution
+- ✅ Assertions
+- ✅ Arrange → Act → Assert
+- ✅ Reading and diagnosing pytest failures
+- ✅ Fixtures and fixture injection
+- ✅ Parametrized tests
+- ✅ Happy-path, loss, and break-even scenarios
+- ✅ Expected exception testing with `pytest.raises()`
+- ✅ Test isolation
+- ✅ Temporary file testing with `tmp_path`
+- ✅ Boundary-value testing
+- ✅ Distinguishing test defects from production-code defects
+- ✅ First Project Atlas automated test suite — 21 passing tests
 
 ---
 
@@ -93,47 +147,61 @@ Project Atlas now includes:
 - ✅ Multi-stock analysis
 - ✅ Input validation
 - ✅ Exception-safe user input
-- ✅ Modular function design
-- ✅ Session summaries
 - ✅ Object-Oriented Stock model
 - ✅ Investment calculations
 - ✅ Investment ratings
 - ✅ Position analysis
 - ✅ Watchlist support
-- ✅ Production-ready project structure
+- ✅ Modular package architecture
+- ✅ Separate input, model, report, and storage responsibilities
+- ✅ Main application orchestration
+- ✅ JSON-based persistent portfolio storage
+- ✅ Existing-stock detection and update flow
+- ✅ Session summary
+- ✅ Persistent portfolio summary
+- ✅ Corrupt JSON protection
+- ✅ Centralized data-file configuration
+- ✅ Automated pytest test suite for model and storage behavior
+- ✅ Boundary and expected-exception tests
+- ✅ Isolated storage testing using temporary files
+- ⏳ Production logging
+- ⏳ Ruff / final Phase 1 code-quality pass
 
 ---
 
 # Current Architecture
 
 ```text
-main.py
-    │
-    ▼
-stock_profile()
-    │
-    ▼
-Stock Object
-    │
-    ├── total_invested()
-    ├── market_value()
-    ├── profit_loss()
-    ├── profit_loss_percentage()
-    ├── investment_rating()
-    └── position_status()
-    │
-    ▼
-print_stock_report()
-    │
-    ▼
-Session Summary
+                         app/main.py
+                             │
+          ┌──────────────────┼──────────────────┐
+          ↓                  ↓                  ↓
+   input/stock_input.py  storage/stock_storage.py  reports/stock_report.py
+          │                  │                  │
+          └──────────────────┼──────────────────┘
+                             ↓
+                      models/stock.py
+                             │
+                             ↓
+                    data/test_data.json
+
+config/config.properties
+          │
+          └──────→ data-file configuration
+
+Tests:
+  tests/test_stock.py
+      └── Stock business logic, boundaries, exceptions
+
+  tests/test_stock_storage.py
+      └── isolated persistence test using tmp_path
 ```
 
 ---
 
 # Git Milestones
 
-| Lesson | Commit |
+| Lesson | Commit / Milestone |
 |---------|-----------------------------------------------|
 | Lesson 1 | Initial Project Atlas Setup |
 | Lesson 2 | Variables & Data Types |
@@ -143,6 +211,10 @@ Session Summary
 | Lesson 6 | Defensive Programming |
 | Lesson 7 | OOP Fundamentals Practice |
 | Lesson 8 | Refactor stock analysis using Stock model |
+| Lesson 9 | Professional Git workflow practice |
+| Lesson 10 | Modular Project Atlas architecture |
+| Lesson 11 | JSON persistence and configuration |
+| Lesson 12 | Automated testing with pytest |
 
 ---
 
@@ -152,19 +224,37 @@ Session Summary
 project-atlas/
 │
 ├── app/
+│   ├── input/
+│   │   └── stock_input.py
 │   ├── models/
 │   │   └── stock.py
-│   │
-│   └── minitasks/
-│       └── stock_profile.py
+│   ├── reports/
+│   │   └── stock_report.py
+│   ├── storage/
+│   │   └── stock_storage.py
+│   └── main.py
+│
+├── config/
+│   └── config.properties
+│
+├── data/
+│   └── test_data.json
 │
 ├── docs/
-│   ├── MASTERPLAN.md
+│   ├── MASTERPLAN_V3.md
 │   ├── PROGRESS_TRACKER.md
 │   └── lessons/
+│       ├── lesson-09.md
+│       ├── lesson-10.md
+│       ├── lesson-11.md
+│       └── lesson-12.md
 │
-├── main.py
+├── tests/
+│   ├── test_stock.py
+│   └── test_stock_storage.py
 │
+├── .env.example
+├── .gitignore
 └── README.md
 ```
 
@@ -172,125 +262,82 @@ project-atlas/
 
 # Current Version
 
-**Project Atlas v0.1**
+**Project Atlas v0.1 — Professional Python Backend**
 
 ### Features Completed
 
-- Professional Python application
-- Object-Oriented design
-- Multi-stock support
-- Investment analysis
-- Session summaries
-- Defensive programming
-- Production code organization
+- Object-Oriented investment model
+- Multi-stock analysis
+- Defensive user input
+- Modular package architecture
+- Investment calculations and reporting
+- Session tracking
+- JSON persistence
+- Persistent portfolio tracking
+- Existing-stock updates
+- Configuration-based data-file path
+- Automated pytest regression suite
+- Isolated persistence testing
 
 ---
 
 # Next Lesson
 
-## Lesson 9 — Git & Professional Development Workflow
+## Lesson 13 — Logging
 
 ### Topics
 
-- Git fundamentals
-- Repository workflow
-- Branches
-- Merge vs Rebase
-- .gitignore
-- Commit message conventions
-- Professional development workflow
+- Why production applications use logging
+- `print()` vs logging
+- Python `logging` fundamentals
+- Log levels: DEBUG, INFO, WARNING, ERROR, CRITICAL
+- Logger configuration
+- Logging exceptions and application events
+- Deciding what should and should not be logged
+- Applying logging to Project Atlas without replacing user-facing output
 
 ### Project Goal
 
-Learn the Git workflow used by professional software engineers before Project Atlas grows into a larger application.
+Introduce production-style application logging so Atlas can record diagnostic and operational events without relying on ad-hoc diagnostic `print()` statements.
 
 ---
 
-# Upcoming Milestones
+# Remaining Phase 1 Milestones
 
-### Phase 2 — Financial Data Engineering
+## Lesson 13 — Logging
+Replace diagnostic `print()` usage where appropriate with structured application logging and learn log levels.
 
-- REST APIs
-- JSON
-- HTTP
-- PostgreSQL
-- Pandas
-- Live Financial Data
+## Lesson 14 — Ruff, Clean Code & Type-Hint Quality
+Apply linting/formatting and perform a focused code-quality pass without overengineering.
 
----
+## Lesson 15 — Phase 1 Integration & Refactoring
+Integrate Phase 1 concepts, remove temporary learning artifacts, verify package boundaries, and prepare Atlas for real external data.
 
-### Phase 3 — LLM Engineering
-
-- OpenAI Responses API
-- Structured Outputs
-- Tool Calling
-- AI Financial Assistant
+## Lesson 16 — Phase 1 Capstone
+Validate the professional Python backend milestone and freeze the Phase 1 baseline before Financial Data Engineering.
 
 ---
 
-### Phase 4 — RAG
+# Later Phases
 
-- Embeddings
-- Vector Databases
-- SEC Filings
-- Earnings Transcripts
-
----
-
-### Phase 5 — Agentic AI & MCP
-
-- LangGraph
-- AI Agents
-- MCP
-- Multi-Agent Research Platform
-
----
-
-### Phase 6 — Production AI
-
-- FastAPI
-- Docker
-- AWS
-- CI/CD
-- Monitoring
-- Production Deployment
-
----
-
-# Long-Term Vision
-
-Project Atlas will evolve through the following stages:
-
-```
-Professional Python Application
-            │
-            ▼
-Financial Data Platform
-            │
-            ▼
-AI Investment Assistant
-            │
-            ▼
-RAG Financial Research Platform
-            │
-            ▼
-Multi-Agent Investment Research Platform
-            │
-            ▼
-Production AI Investment Platform
-            │
-            ▼
-Autonomous AI Research System
-```
+Phase 2 remains Financial Data Engineering; Phase 3 LLM Engineering; Phase 4 RAG; Phase 5 Agentic AI & MCP; Phase 6 Production AI Engineering, per the authoritative Master Plan.
 
 ---
 
 # Mentor Notes
 
-Every lesson should accomplish three things:
+Every lesson should:
 
 1. Teach a new engineering concept.
 2. Improve Project Atlas.
 3. Move one step closer to the final production AI platform.
 
-The objective is not simply to finish lessons, but to build a portfolio-quality AI system that demonstrates professional software engineering and AI engineering skills.
+## Execution Rule
+
+Protect the roadmap, but optimize the time spent reaching it.
+
+- Learn roadmap-critical concepts deeply.
+- Implement supporting engineering concepts enough to prove understanding.
+- Timebox tooling/configuration/Git edge cases.
+- Avoid optional refactoring that does not materially improve the current learning objective.
+- If an incidental issue consumes too much study time, use the exact solution and continue.

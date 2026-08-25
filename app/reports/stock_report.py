@@ -32,3 +32,16 @@ def print_stock_report(
     print(f"{'POSITION':<20} - {stock.position_status()}")
     print(f"{'ON WATCHLIST':<20} - {stock.is_watchlist}")
     print("="*len(report_title))
+
+
+def print_summary(str , stock_list):
+    print("\n" + "="*40)
+    print("Total ")
+    print("="*40)
+        
+    print(f"{str} {len(stock_list)}")
+    
+    for stock_item in stock_list:
+        print(f"- {stock_item.ticker}")
+        
+    print("\n" + "="*40)
