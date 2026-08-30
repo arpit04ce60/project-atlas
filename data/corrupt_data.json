@@ -1,0 +1,7 @@
+{
+    "stocks": [
+        {
+            "ticker": "NVDA",
+            "company_name": "NVIDIA",
+            "current_price": 8999.0,
+            "purchase_price": 99.0,

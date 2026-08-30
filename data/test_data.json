@@ -119,6 +119,30 @@
             "purchase_price": 900.0,
             "number_of_shares": 80,
             "is_watchlist": false
+        },
+        {
+            "ticker": "CEG",
+            "company_name": "CONSTELLATION ENERGY",
+            "current_price": 500.0,
+            "purchase_price": 450.0,
+            "number_of_shares": 90,
+            "is_watchlist": true
+        },
+        {
+            "ticker": "CAT",
+            "company_name": "CATERPILLAR",
+            "current_price": 600.0,
+            "purchase_price": 900.0,
+            "number_of_shares": 80,
+            "is_watchlist": false
+        },
+        {
+            "ticker": "SHOP",
+            "company_name": "SHOPIFY",
+            "current_price": 888.0,
+            "purchase_price": 666.0,
+            "number_of_shares": 80,
+            "is_watchlist": true
         }
     ]
 }
