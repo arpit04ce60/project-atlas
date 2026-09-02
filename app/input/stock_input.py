@@ -1,7 +1,7 @@
 from app.models.stock import Stock
 
 
-def check_user_text_input(prompt_message):
+def check_user_text_input(prompt_message: str) -> str:
     """
     This function checks if a users input is blank and prompt them to enter valid information
 
@@ -16,10 +16,10 @@ def check_user_text_input(prompt_message):
         if user_input:
             return user_input
         else:
-            print("Entered information is not valid please try Again")
+            print("Please enter a valid value.")
 
 
-def check_user_float_input(prompt_message, allow_zero):
+def check_user_float_input(prompt_message: str, allow_zero: bool) -> float:
     """
     This function asks user to enter numerical information which would be a decimal number
     Args
@@ -34,20 +34,20 @@ def check_user_float_input(prompt_message, allow_zero):
         try:
             user_input = float(input(prompt_message).strip())
         except ValueError:
-            print("Enter a valid number")
+            print("Please enter a valid number.")
             continue
 
         if user_input < 0:
-            print("Entered Value Cannot be negative")
+            print("This value cannot be negative.")
             continue
         elif not allow_zero and user_input == 0:
-            print("Entered Value needs to be a number greater  0")
+            print("This value must be greater than 0.")
             continue
         else:
             return user_input
 
 
-def check_user_integer_input(prompt_message, allow_zero):
+def check_user_integer_input(prompt_message: str, allow_zero: bool) -> int:
     """
     This function asks user to enter numerical information which would be a whole number
     Args
@@ -61,20 +61,20 @@ def check_user_integer_input(prompt_message, allow_zero):
         try:
             user_input = int(input(prompt_message).strip())
         except ValueError:
-            print("Please enter a valid number")
+            print("Please enter a valid number.")
             continue
 
         if user_input < 0:
-            print("Entered Value cannot be negative")
+            print("This value cannot be negative.")
             continue
         elif not allow_zero and user_input == 0:
-            print("Entered Value needs to be a number greater  0")
+            print("This value must be greater than 0.")
             continue
         else:
             return user_input
 
 
-def check_yes_no_input(prompt_message):
+def check_yes_no_input(prompt_message: str) -> bool:
     """
     This function asks user to enter yes or no and returns True for yes and False for no
     Args
@@ -87,7 +87,7 @@ def check_yes_no_input(prompt_message):
     while True:
         user_input = input(prompt_message).strip().lower()
         if user_input not in ["yes", "no"]:
-            print("Entered Value needs to be yes or no")
+            print("Please enter 'yes' or 'no'.")
             continue
         return user_input == "yes"
 

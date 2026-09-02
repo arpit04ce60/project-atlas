@@ -14,8 +14,10 @@ from app.storage.stock_storage import (
     stock_to_dict,
 )
 
+logger = logging.getLogger(__name__)
 
-def configure_logger(configs: Properties):
+
+def configure_logger(configs: Properties) -> None:
     log_file_path = resolve_config_path(configs, "log.file")
 
     log_file_path.parent.mkdir(parents=True, exist_ok=True)
@@ -27,7 +29,7 @@ def configure_logger(configs: Properties):
     )
 
 
-def welcome():
+def welcome() -> None:
     print("=" * 60)
     print("Project Atlas")
     print("AI Investment Research Platform")
@@ -56,16 +58,12 @@ def resolve_config_path(configs: Properties, property_name: str) -> Path:
     return Path(resolved_path)
 
 
-def run_atlas(configs: Properties):
-    """This function asks the user to enter stock related data and once all information has been entered
-    user is asked again if they would like to add more stocks, when the user says no a complete
-    list of stocks is printed
+def run_atlas(configs: Properties) -> None:
+    """Run the interactive Project Atlas stock analysis workflow."""
 
-    """
-    logger = logging.getLogger(__name__)
     stock_file_path = resolve_config_path(configs, "data.file")
 
-    logger.debug(f"stock file path is {stock_file_path}")
+    logger.debug("stock file path is %s", stock_file_path)
 
     stocks_analyzed: list[Stock] = []
     stocks_saved: list[Stock] = []
@@ -91,10 +89,10 @@ def run_atlas(configs: Properties):
 
         else:
             print(
-                f" {stock.ticker} was already present , and user does not with to update it"
+                f"{stock.ticker} was already present, and the user chose not to update it"
             )
             logger.info(
-                "%s was already present , and user does not with to update it",
+                "%s was already present, and the user chose not to update it",
                 stock.ticker,
             )
 
@@ -107,14 +105,14 @@ def run_atlas(configs: Properties):
     retrieved_stock_dict_from_json = stock_retrieve_data(stock_file_path)
 
     for item in retrieved_stock_dict_from_json["stocks"]:
-        savedstock = dict_to_stock(item)
-        stocks_saved.append(savedstock)
+        saved_stock = dict_to_stock(item)
+        stocks_saved.append(saved_stock)
 
     print_summary("Stocks analyzed in this session", stocks_analyzed)
     print_summary("Total stocks saved in your portfolio", stocks_saved)
 
 
-def main():
+def main() -> None:
     welcome()
     configs = load_config()
     configure_logger(configs)
