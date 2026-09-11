@@ -1,101 +1,172 @@
-# Project Atlas --- Progress Tracker
+# Project Atlas — Progress Tracker
+
+## Goal
+Become an AI Engineer capable of building production AI applications through Project Atlas — an AI Investment Research Platform.
 
 ## Current Status
 
-**Phase 1 --- Python & Software Engineering**
+**Phase 1 — Python & Software Engineering: COMPLETE (16/16 — 100%)**
 
-**15 of 16 Phase 1 lessons completed --- 93.75%**
+**Next:** Phase 2 — Financial Data Engineering
 
-Only the Phase 1 Capstone remains before Phase 2.
+---
 
-------------------------------------------------------------------------
+## Phase 1 — Python & Software Engineering
 
-## Phase 1 --- Python & Software Engineering
+| Lesson | Topic | Status |
+|---|---|---|
+| 1 | Environment Setup | ✅ Completed |
+| 2 | Variables & Data Types | ✅ Completed |
+| 3 | Operators & Conditional Logic | ✅ Completed |
+| 4 | Loops / Multi-Stock Processing | ✅ Completed |
+| 5 | Function Design & Refactoring | ✅ Completed |
+| 6 | Exception Handling | ✅ Completed |
+| 7 | Object-Oriented Programming | ✅ Completed |
+| 8 | Refactoring Atlas with Classes | ✅ Completed |
+| 9 | Git & Professional Git Workflow | ✅ Completed |
+| 10 | Modules, Packages & Project Architecture | ✅ Completed |
+| 11 | File Handling, JSON & Persistence | ✅ Completed |
+| 12 | Testing with pytest | ✅ Completed |
+| 13 | Logging | ✅ Completed |
+| 14 | Ruff, Clean Code & Type-Hint Quality | ✅ Completed |
+| 15 | Phase 1 Integration & Refactoring | ✅ Completed |
+| 16 | Phase 1 Capstone — Portfolio Performance Analysis | ✅ Completed |
 
-  Lesson   Topic                                      Status
-  -------- ------------------------------------------ --------------
-  1        Environment Setup                          ✅ Completed
-  2        Variables & Data Types                     ✅ Completed
-  3        Operators & Conditional Logic              ✅ Completed
-  4        Loops & Multi-Stock Processing             ✅ Completed
-  5        Function Design & Refactoring              ✅ Completed
-  6        Exception Handling                         ✅ Completed
-  7        Object-Oriented Programming                ✅ Completed
-  8        Refactoring Atlas with Classes             ✅ Completed
-  9        Git & Professional Git Workflow            ✅ Completed
-  10       Modules, Packages & Project Architecture   ✅ Completed
-  11       File Handling, JSON & Persistence          ✅ Completed
-  12       Testing with pytest                        ✅ Completed
-  13       Logging                                    ✅ Completed
-  14       Ruff, Clean Code & Type-Hint Quality       ✅ Completed
-  15       Phase 1 Integration & Refactoring          ✅ Completed
-  16       Phase 1 Capstone                           ⏳ Next
+### Phase 1 Progress
 
-------------------------------------------------------------------------
+**16 / 16 lessons completed — 100%**
 
-## Lesson 15 Milestone
+---
 
-Lesson 15 integrated and hardened the existing Phase 1 application.
+## Lesson 16 Capstone Outcome
 
-Completed work included:
+Implemented a new `Portfolio` domain model for collection-level stock analysis.
 
--   cross-module architecture review
--   type-hint integration
--   JSON storage refactoring
--   stronger risk-based storage tests
--   repository-level AI-assisted code review
--   reporting and user-message cleanup
--   manual end-to-end smoke testing
--   negative currency presentation fix
--   repository artifact cleanup
--   focused Git commit review
+Capabilities added:
 
-Final automated test suite:
+- best-performing stock analysis
+- worst-performing stock analysis
+- tie handling
+- empty-portfolio handling
+- portfolio CLI reporting
+- integration with persisted Stock objects
 
-``` text
-25 passed
+Additional Python/testing concepts learned:
+
+- list comprehensions
+- generator expressions
+- set comprehensions
+- pytest `capsys`
+- risk-based reporting tests
+
+Final quality gate:
+
+```text
+Ruff formatting     → clean
+Ruff linting        → clean
+pytest              → 33/33 passed
+manual CLI smoke    → passed
+staged diff review  → passed
+commit/push         → completed
 ```
 
-Lesson 15 Git milestone:
+---
 
-``` text
-fbfec7b — lesson 15 : refactor phase 1 application integration
-```
+# Phase 2 — Financial Data Engineering
 
-------------------------------------------------------------------------
+## Status
 
-## Next Lesson
+**NEXT / NOT STARTED**
 
-# Lesson 16 --- Phase 1 Capstone
+Authoritative topics:
 
-The capstone is the final validation that the Phase 1 skills can be
-applied together without treating each concept as an isolated exercise.
+- REST APIs
+- HTTP
+- JSON
+- Authentication
+- SQL
+- PostgreSQL
+- Pandas
+- Pydantic
+- Financial Data Processing
 
-After successful completion:
+### Phase 2 Objective
 
-**Phase 1 = 16/16 --- 100%**
+Move Project Atlas from primarily manually entered/local financial data toward reliable external financial-data ingestion and processing.
 
-Then Project Atlas proceeds to:
+The Phase 1 architecture remains the foundation. New data-engineering components should be introduced deliberately rather than replacing working boundaries without reason.
 
-## Phase 2 --- Financial Data Engineering
+---
 
-Planned Phase 2 topics:
+# Future Phases
 
--   REST APIs
--   HTTP
--   JSON
--   Authentication
--   SQL
--   PostgreSQL
--   Pandas
--   Pydantic
--   Financial Data Processing
+## Phase 3 — LLM Engineering
 
-------------------------------------------------------------------------
+- OpenAI Responses API
+- Prompt Engineering
+- Structured Outputs
+- Tool Calling
+- Function Calling
+- LLM Evaluation
+- Guardrails
+- AI Application Design
+- LLM Best Practices
 
-## Overall Project Direction
+## Phase 4 — RAG
 
-Project Atlas continues toward a production-capable AI investment
-research platform. Phase 1 establishes the software-engineering
-foundation required before introducing financial data systems, LLM
-engineering, retrieval, agents, and production deployment.
+- Embeddings
+- Vector Databases
+- Chunking
+- Retrieval
+- RAG Pipelines
+- SEC Filings
+- Earnings Call Transcripts
+
+## Phase 5 — Agentic AI & MCP
+
+- Tool Calling Workflows
+- Single Agent Design
+- LangGraph
+- Multi-Agent Systems
+- MCP
+- External Tool Integration
+- Agent Memory
+- Agent Planning
+- Agent Orchestration
+
+## Phase 6 — Production AI
+
+- FastAPI
+- Docker
+- AWS
+- Authentication
+- CI/CD
+- Monitoring
+- Observability
+- AI Evaluation
+- Deployment
+- Production Operations
+
+---
+
+# Project Engineering Principles
+
+- Learn core concepts deeply rather than copying implementations.
+- Keep Project Atlas production-oriented and differentiated.
+- Protect the authoritative roadmap from unnecessary scope drift.
+- Use AI-assisted development deliberately while retaining engineering ownership.
+- Keep business logic, persistence, presentation, and orchestration responsibilities separated.
+- Test according to risk rather than chasing arbitrary coverage percentages.
+- Treat a green test suite as regression evidence, not proof that all behavior is correct.
+- Use manual/integration validation where automated tests do not fully exercise application wiring.
+- Review diffs before commits and keep commits logically scoped.
+- Introduce agents only where agentic behavior genuinely adds value.
+- Re-evaluate fast-moving AI technologies when their phase is reached rather than adopting tools solely because they appear in an older roadmap.
+
+---
+
+## Current Transition Point
+
+**Phase 1 is complete.**
+
+The next Project Atlas study session begins **Phase 2 — Financial Data Engineering**, starting with the API/HTTP/data-ingestion foundation required to bring real financial information into Atlas.
