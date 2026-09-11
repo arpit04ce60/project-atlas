@@ -1,3 +1,4 @@
+from app.models.portfolio import Portfolio
 from app.models.stock import Stock
 
 
@@ -44,5 +45,38 @@ def print_summary(summary_title: str, stock_list: list[Stock]) -> None:
 
     for stock_item in stock_list:
         print(f"  - {stock_item.ticker}")
+
+    print("=" * 50 + "\n")
+
+
+def print_portfolio_report(portfolio: Portfolio) -> None:
+    best_performing_stocks = portfolio.best_performing_stocks()
+    worst_performing_stocks = portfolio.worst_performing_stocks()
+
+    print("\n" + "=" * 50)
+    print("Best Performing Stocks")
+    print("=" * 50)
+
+    if not best_performing_stocks:
+        print("Stock portfolio is empty")
+    else:
+        for stock in best_performing_stocks:
+            print(
+                f"- {stock.ticker:<20} Maximum Return : {stock.profit_loss_percentage():.2f}%"
+            )
+
+    print("=" * 50 + "\n")
+
+    print("\n" + "=" * 50)
+    print("Worst Performing Stocks")
+    print("=" * 50)
+
+    if not worst_performing_stocks:
+        print("Stock portfolio is empty")
+    else:
+        for stock in worst_performing_stocks:
+            print(
+                f"- {stock.ticker:<20} Minimum Return : {stock.profit_loss_percentage():.2f}%"
+            )
 
     print("=" * 50 + "\n")

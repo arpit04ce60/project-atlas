@@ -4,8 +4,13 @@ from pathlib import Path
 from jproperties import Properties
 
 from app.input.stock_input import check_yes_no_input, collect_stock_input
+from app.models.portfolio import Portfolio
 from app.models.stock import Stock
-from app.reports.stock_report import print_stock_report, print_summary
+from app.reports.stock_report import (
+    print_portfolio_report,
+    print_stock_report,
+    print_summary,
+)
 from app.storage.stock_storage import (
     dict_to_stock,
     existing_stock_check,
@@ -108,8 +113,10 @@ def run_atlas(configs: Properties) -> None:
         saved_stock = dict_to_stock(item)
         stocks_saved.append(saved_stock)
 
+    portfolio = Portfolio(stocks_saved)
     print_summary("Stocks analyzed in this session", stocks_analyzed)
     print_summary("Total stocks saved in your portfolio", stocks_saved)
+    print_portfolio_report(portfolio)
 
 
 def main() -> None:
