@@ -1,0 +1,15 @@
+[project]
+name = "project-atlas"
+version = "0.1.0"
+description = "AI-powered investment research platform"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx",
+    "jproperties",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+]
