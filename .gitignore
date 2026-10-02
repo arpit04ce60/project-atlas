@@ -4,4 +4,5 @@ __pycache__/
 *$py.class
 data/store_sec.json
 gitdiffoutput.txt
+.env
 
